@@ -1,23 +1,24 @@
 # Overview
 
-This page provide's an overview of <studentname's> contribution to the AESD Final Project <Projectname>
+This page provide's an overview of Hatem's contribution to the AESD Final Project.
 
 # Video Outline
 See <TODO: insert link to video>
 
 The video demonstrates:
-* Setup of widget X
-* Connect to widget X using widget Y
-* Show feature Z of Widget X
+* Connection to target, Raspberry Pi.
+* Overview of relevant applications on target file system.
+* Testing final outcome, streaming images through socket server.
 
 ## Challenges
 My most difficult challenge when implementing this project were:
-* Challenge 1
-* Challenge 2
-* ...
+* Porting existing code into Yocto.
+* Working with kernel's low level APIs, V4L2.
+* Partial builds of application components.
+* Synchronizing development, build, and target environments, including networking challenges.
 
 ## Lessons Learned
 The most important topics I learned from this project were:
-* Lesson 1
-* Lesson 2
-* ...
+* Yocto environment and basic setup.
+* How to connect and quickly test a camera module on a Linux environment.
+* Kernel's low-level facilities for capturing images.
