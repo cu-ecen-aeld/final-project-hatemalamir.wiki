@@ -16,7 +16,6 @@
 | Sprint 1         | :heavy_check_mark:                | Hatem              | [Package Addition](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/4) |
 | Sprint 1         | :heavy_check_mark:                | Hatem              | [Initial Testing on Target](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/5) |
 | Sprint 2         | :heavy_plus_sign:                | Hatem              | [Camera Setup](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/6) |
-| Sprint 2         | :x:                | Hatem              | [Camera Basic IO](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/7) |
-| Sprint 3         | :x:                | Hatem              | [New aesdsocket Commands to Control Camera](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/8) |
-| Sprint 3         | :x:                | Hatem              | [New aesdsocket Commands to Control History](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/9) |
-| Sprint 3         | :x:                | Hatem              | [Final Testing on Target](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/10) |
+| Sprint 2         | :heavy_check_mark:                | Hatem              | [Camera Basic IO](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/7) |
+| Sprint 3         | :heavy_check_mark:                | Hatem              | [New aesdsocket Commands to Control Camera](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/8) |
+| Sprint 3         | :heavy_check_mark:                | Hatem              | [Final Testing on Target](https://github.com/hatemalamir/final-project-assignment-hatemalamir/issues/10) |
