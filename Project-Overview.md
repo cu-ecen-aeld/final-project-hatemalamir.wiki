@@ -43,3 +43,7 @@ AESD application code will be hosted in in a repository at https://github.com/cu
 
 # Schedule Page
 [Schedule Page](https://github.com/users/hatemalamir/projects/1/views/1)
+
+
+# Student Video Demo
+[Video Desc Page](https://github.com/cu-ecen-aeld/final-project-hatemalamir/wiki/Hatem's-Final-Project-Video)
