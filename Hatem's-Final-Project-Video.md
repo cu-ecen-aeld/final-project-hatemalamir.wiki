@@ -3,12 +3,13 @@
 This page provide's an overview of Hatem's contribution to the AESD Final Project.
 
 # Video Outline
-See <TODO: insert link to video>
+See [Image Streaming with Raspberry Pi](https://youtu.be/mgXkn2M6-fM)
 
 The video demonstrates:
 * Connection to target, Raspberry Pi.
-* Overview of relevant applications on target file system.
-* Testing final outcome, streaming images through socket server.
+* Verifying target environment.
+* Watching application logs.
+* Streaming text and images through socket server.
 
 ## Challenges
 My most difficult challenge when implementing this project were:
