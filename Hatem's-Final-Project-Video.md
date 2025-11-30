@@ -10,6 +10,7 @@ The video demonstrates:
 * Verifying target environment.
 * Watching application logs.
 * Streaming text and images through socket server.
+* Overview of development environment.
 
 ## Challenges
 My most difficult challenge when implementing this project were:
